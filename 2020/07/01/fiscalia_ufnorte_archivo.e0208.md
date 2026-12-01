@@ -4,6 +4,7 @@ expediente: "MPF00479852"
 original_filename: "Archivo 641840.pdf"
 fecha_creacion_pdf: "2020-07-01T12:07:17-03"
 origen_email: "fuentes/emails/fiscalias.gob.ar/resoluciones-denuncia-641840.e0208.eml"
+firma_digital: "CECILIA MARTHA AMIL MARTIN Jul 01 2020 12:07:19; firma: Signature is Valid.; certificado: Certificate has Expired"
 ---
 
 MPF CABA

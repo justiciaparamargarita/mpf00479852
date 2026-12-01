@@ -4,6 +4,7 @@ expediente: "MPF00479852"
 original_filename: "DictamenDeRevision Nro. 131.pdf"
 fecha_creacion_pdf: "2020-07-23T11:45:14-03"
 origen_email: "fuentes/emails/fiscalias.gob.ar/den-641840.e0176.eml"
+firma_digital: "Eduardo Javier Riggi Jul 23 2020 11:45:16; firma: Signature is Valid.; certificado: Certificate has Expired"
 ---
 
 MPF CABA
@@ -114,6 +115,7 @@ parte interesada.
 Sirva el presente de muy atenta nota de envío.
 DICTAMEN Nº 131/REV-FCN/20
 
+[firma: rúbrica en imagen dentro del recuadro de firma electrónica, junto a un código QR]
 EDUARDO JAVIER RIGGI
 FISCAL DE CAMARA
 eriggi@fiscalias.gob.ar
